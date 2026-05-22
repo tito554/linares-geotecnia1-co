@@ -1,0 +1,51 @@
+# Mecanicadesuelos — Linares
+
+> Geotechnical engineering services in Linares, Chile.
+
+## Services
+- [Aislacion Sismica](https://linares.geotecnia1.co/aislacion-sismica/)
+- [Anclajes](https://linares.geotecnia1.co/anclajes/)
+- [Calicatas](https://linares.geotecnia1.co/calicatas/)
+- [Cbr Vial](https://linares.geotecnia1.co/cbr-vial/)
+- [Cimentaciones](https://linares.geotecnia1.co/cimentaciones/)
+- [Columnas Grava](https://linares.geotecnia1.co/columnas-grava/)
+- [Densidad Cono Arena](https://linares.geotecnia1.co/densidad-cono-arena/)
+- [Ensayo Cpt](https://linares.geotecnia1.co/ensayo-cpt/)
+- [Ensayos Proctor](https://linares.geotecnia1.co/ensayos-proctor/)
+- [Estabilidad Taludes](https://linares.geotecnia1.co/estabilidad-taludes/)
+- [Excavaciones Profundas](https://linares.geotecnia1.co/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://linares.geotecnia1.co/excavaciones-subterraneo/)
+- [Exploracion](https://linares.geotecnia1.co/exploracion/)
+- [Geotecnia Vial](https://linares.geotecnia1.co/geotecnia-vial/)
+- [Granulometria](https://linares.geotecnia1.co/granulometria/)
+- [Inyecciones](https://linares.geotecnia1.co/inyecciones/)
+- [Laboratorio In Situ](https://linares.geotecnia1.co/laboratorio-in-situ/)
+- [Laboratorio Lab](https://linares.geotecnia1.co/laboratorio-lab/)
+- [Licuefaccion](https://linares.geotecnia1.co/licuefaccion/)
+- [Limites Atterberg](https://linares.geotecnia1.co/limites-atterberg/)
+- [Losas Fundacion](https://linares.geotecnia1.co/losas-fundacion/)
+- [Masw](https://linares.geotecnia1.co/masw/)
+- [Mejoramiento](https://linares.geotecnia1.co/mejoramiento/)
+- [Microzonificacion Sismica](https://linares.geotecnia1.co/microzonificacion-sismica/)
+- [Monitoreo Excavaciones](https://linares.geotecnia1.co/monitoreo-excavaciones/)
+- [Muros Contencion](https://linares.geotecnia1.co/muros-contencion/)
+- [Pavimento Flexible](https://linares.geotecnia1.co/pavimento-flexible/)
+- [Pavimento Rigido](https://linares.geotecnia1.co/pavimento-rigido/)
+- [Permeabilidad In Situ](https://linares.geotecnia1.co/permeabilidad-in-situ/)
+- [Pilotes](https://linares.geotecnia1.co/pilotes/)
+- [Refraccion Sismica](https://linares.geotecnia1.co/refraccion-sismica/)
+- [Resistividad](https://linares.geotecnia1.co/resistividad/)
+- [Sismica](https://linares.geotecnia1.co/sismica/)
+- [Sondajes Spt](https://linares.geotecnia1.co/sondajes-spt/)
+- [Taludes](https://linares.geotecnia1.co/taludes/)
+- [Triaxial](https://linares.geotecnia1.co/triaxial/)
+- [Tuneles Suelo Blando](https://linares.geotecnia1.co/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://linares.geotecnia1.co/vibrocompactacion/)
+- [Zapatas](https://linares.geotecnia1.co/zapatas/)
+
+## Contact
+- Website: https://linares.geotecnia1.co/
+
+## About
+This site provides geotechnical engineering services in Linares, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
